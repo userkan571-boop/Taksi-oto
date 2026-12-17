@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "647275468559",
+    "project_id": "taksi-durak-617f0",
+    "storage_bucket": "taksi-durak-617f0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:647275468559:android:4bc10ee208d0b84fadd07a",
+        "android_client_info": {
+          "package_name": "com.duragim.taksi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYDGnlcUKRY5XicfC9BntpISeyxdyIvY4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
